@@ -25,7 +25,20 @@ main{padding:14px;max-width:760px;margin:auto}.card{background:linear-gradient(1
 .history-item{padding:12px 0;border-bottom:1px solid var(--line)}.history-item:last-child{border-bottom:0}.history-item .top{display:flex;justify-content:space-between;gap:10px}.history-item small{color:var(--muted)}.import-label{display:block;text-align:center;background:#132137;color:#cbd5e1;margin-top:14px;border:1px dashed #3a4c66}
 .bottom-nav{position:fixed;bottom:0;left:0;right:0;height:72px;background:rgba(9,17,30,.96);backdrop-filter:blur(14px);display:flex;justify-content:space-around;padding-bottom:env(safe-area-inset-bottom);border-top:1px solid rgba(255,255,255,.06);z-index:6}.bottom-nav button{background:transparent;border:0;color:var(--muted);font-weight:800}.bottom-nav .active{color:var(--accent)}
 dialog{border:0;border-radius:18px;background:transparent;max-width:420px;width:90%}dialog::backdrop{background:rgba(0,0,0,.65)}.dialog-card{background:var(--panel);color:var(--text);padding:18px;border-radius:18px;border:1px solid var(--line)}.dialog-card button{margin-top:10px}
-@media(max-width:480px){.actions{grid-template-columns:1fr}.exercise{grid-template-columns:26px 1fr}.exercise-log{grid-column:2;width:100%}.grid-2{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){
+  .actions{grid-template-columns:1fr}
+  .exercise{grid-template-columns:26px 1fr;align-items:start}
+  .exercise-log{
+    grid-column:2;
+    width:100%!important;
+    min-width:0;
+    height:44px;
+    font-size:16px;
+    padding:10px 12px;
+    margin-top:6px
+  }
+  .grid-2{grid-template-columns:1fr 1fr}
+}
 
   </style>
 </head>
